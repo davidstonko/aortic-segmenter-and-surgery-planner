@@ -5,7 +5,7 @@ type: software
 authors:
   - family-names: Stonko
     given-names: "David P."
-    orcid: "https://orcid.org/0000-0002-2804-3857"
+    orcid: "https://orcid.org/0000-0002-2804-2857"
 repository-code: "https://github.com/davidstonko/aortic-segmenter-and-surgery-planner"
 url: "https://localminimum.us/research/"
 abstract: >-
